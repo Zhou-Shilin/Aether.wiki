@@ -42,7 +42,7 @@ We use **PostHog** to process the anonymous analytical data mentioned above. Pos
 
 - The data sent to PostHog is stripped of any personally identifiable information (PII).
 
-- You can opt-out of this anonymous telemetry at any time within the App Settings.
+- You can opt-out of this anonymous telemetry at any time by stop using the software.
 
 
 
